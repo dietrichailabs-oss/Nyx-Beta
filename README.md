@@ -208,4 +208,15 @@ Previous public release candidate: `1.0.0-rc.7`
 
 **Dietrich AI Labs**
 
-Use the official Nyx public-beta release/distribution channel from which this build was obtained. No dedicated public support email address and no guaranteed response time are designated for RC8.
+DietrichAILabs.com is the official public product, download, documentation, checksum, and support hub. GitHub provides the public source repository, issue tracker, development history, and release mirror. For support, email **dietrichailabs@gmail.com**; GitHub Issues remains the preferred public bug-report channel.
+
+---
+
+## Official Links
+
+- [Official website](https://www.dietrichailabs.com/)
+- [Product page](https://www.dietrichailabs.com/nyx.html)
+- [Download center](https://www.dietrichailabs.com/downloads.html)
+- Support: [dietrichailabs@gmail.com](mailto:dietrichailabs@gmail.com)
+
+DietrichAILabs.com is the official product, download, documentation, checksum, release-information, status, and guides hub. GitHub provides source repositories, issues, development history, and release mirrors where applicable.
