@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dietrichailabs-oss/Nyx-Beta/releases/tag/1.0.0RC9.5"><img src="https://img.shields.io/badge/latest-RC9-5d5fef?style=for-the-badge" alt="Latest public beta: RC9" /></a>
+  <a href="https://github.com/dietrichailabs-oss/Nyx-Beta/releases/tag/1.0.0RC9.5"><img src="https://img.shields.io/badge/latest-RC9-5d5fef?style=for-the-badge" alt="Latest release candidate: RC9" /></a>
   <a href="https://github.com/dietrichailabs-oss/Nyx-Beta/issues/new?template=bug_report.yml"><img src="https://img.shields.io/badge/report-a%20bug-d73a4a?style=for-the-badge" alt="Report a bug" /></a>
   <a href="https://www.dietrichailabs.com/nyx.html"><img src="https://img.shields.io/badge/Dietrich%20AI%20Labs-website-28bcb6?style=for-the-badge" alt="Official website" /></a>
 </p>
@@ -19,7 +19,7 @@
 
 *RC9 UI preview. Illustrative conversation and fictional hardware/model inventory and usage figures, shown for demonstration and privacy.*
 
-## Download Nyx Beta 1.0 RC9
+## Download Nyx 1.0 RC9 (Release Candidate)
 
 **[Official release and full notes](https://github.com/dietrichailabs-oss/Nyx-Beta/releases/tag/1.0.0RC9.5)**
 
@@ -34,10 +34,22 @@ Windows includes the RC9.5 update refinements. Linux is the separately tested RC
 
 - Nightglass workspace, unified custom window chrome, and Watch Live agent progress.
 - Faster controlled workflows; scale the work to the model and job instead of unnecessarily using the largest model. Recorded build/test results and final project links appear in chat.
-- Local Ollama and GGUF model management, backend discovery, and optional user-controlled Smart Web.
+- Local Ollama model discovery on both platforms; managed GGUF / llama.cpp model setup and downloads on Windows; optional user-controlled Smart Web.
 - Native installed application for Windows and Ubuntu 26.04 / Lubuntu 26.04 / Nyx OS; persistent local profile and separate session authorization.
 - Signed official website update discovery, verified package download and in-app managed installation. Windows restart dialog matches the app; Update Now requires user authorization, with Restart Now or Later after installation.
 - Windows Nyx taskbar identity and tray icon. Computer Use starts off; saved permissions remain separate from an active authorization.
+
+## Platform features
+
+| Feature | Windows 11 x64 | Ubuntu / Lubuntu 26.04 / Nyx OS amd64 |
+|---|---|---|
+| Local Ollama backend and project agents | Supported | Supported |
+| Managed GGUF / llama.cpp setup and downloads | Supported | Not available in RC9 |
+| Native desktop app control | Supervised, subject to permissions and app compatibility | Not available in RC9 |
+| Signed website update checks | RC9.5 | RC9 |
+| Optional downloadable voice packs | Windows add-ons | Not available in RC9 |
+
+Not every installed application is recognized by name. If a launch request is ambiguous, name the exact app; no unrestricted PC control is implied.
 
 ## Getting started
 
@@ -45,6 +57,13 @@ Windows includes the RC9.5 update refinements. Linux is the separately tested RC
 2. Open Nyx from the Start menu or applications menu and choose a local backend and model. Model weights are separate downloads; choose one that fits your RAM/VRAM. Local CPU inference may be slower.
 3. Use Main Chat for normal chat. Choose Projects and Watch Live when building a project with agents. Review permission requests and exact actions before approving them. Review output and run tests before relying on it.
 4. Open Settings → Updater → Check for Updates Now. An authenticated available update can be downloaded and installed from the app; the OS may request administrator approval. Optional automatic checks are available while Nyx is open.
+
+### Uninstall or upgrade
+
+- Windows: use Settings → Apps → Installed apps → Nyx → Uninstall, or the Start menu's Uninstall Nyx entry. The installer uses separate version directories and an unchanged EULA receipt for authorized in-app upgrades. Back up local projects and settings before changing versions.
+- Linux: remove the `nyx-core` package through the system package manager, or use `sudo apt remove nyx-core`. Nyx's personal data and separately installed models are not part of the DEB; back up projects and settings before removal. The current Linux release is the first public Linux package, so no earlier public Linux-to-RC9 upgrade is available to test.
+
+### Voice add-ons
 
 Voice support: standard system voice is available on Windows. [Listen to five optional voices on our website](https://www.dietrichailabs.com/nyx-voices/) and [download individual available Windows voice installers](https://github.com/dietrichailabs-oss/Nyx-Beta/releases/tag/voice-packs-1.0.0-rc.1). Shared engines are reused; voices are not bundled into the core setup.
 
