@@ -46,7 +46,7 @@ Windows includes the RC9.5 update refinements. Linux is the separately tested RC
 3. Use Main Chat for normal chat. Choose Projects and Watch Live when building a project with agents. Review permission requests and exact actions before approving them. Review output and run tests before relying on it.
 4. Open Settings → Updater → Check for Updates Now. An authenticated available update can be downloaded and installed from the app; the OS may request administrator approval. Optional automatic checks are available while Nyx is open.
 
-Voice support: standard system voice is available on Windows. Additional optional voices are being qualified as individual downloads; they are not bundled into the core setup.
+Voice support: standard system voice is available on Windows. [Listen to five optional voices on our website](https://www.dietrichailabs.com/nyx-voices/) and [download individual available Windows voice installers](https://github.com/dietrichailabs-oss/Nyx-Beta/releases/tag/voice-packs-1.0.0-rc.1). Shared engines are reused; voices are not bundled into the core setup.
 
 ## Privacy and beta limitations
 
