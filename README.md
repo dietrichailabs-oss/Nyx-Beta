@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/nyx-rc9-anonymized-screenshot.png" alt="Nyx RC9 Nightglass workspace with illustrative anonymized system data" width="100%" /></p>
+<p align="center"><img src="assets/nyx-rc9-demo-screenshot.png" alt="Nyx RC9 Nightglass workspace with illustrative anonymized system data" width="100%" /></p>
 
 # Nyx — Local AI Workspace
 
@@ -17,7 +17,7 @@
 
 **Private. Local. Powerful.** Nyx is a local-first AI workspace from Dietrich AI Labs for running supported local models, managing knowledge and projects, and using supervised computer tools. This public repository distributes beta installers, release information, and tester documentation; it is not the private development repository.
 
-*RC9 UI preview. Hardware/model inventory and utilization figures have been replaced with fictional example values for privacy.*
+*RC9 UI preview. Illustrative conversation and fictional hardware/model inventory and usage figures, shown for demonstration and privacy.*
 
 ## Download Nyx Beta 1.0 RC9
 
